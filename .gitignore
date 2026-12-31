@@ -1,0 +1,13 @@
+# Kept offline
+practice/
+
+# Secrets, data, model weights
+.env
+data/
+checkpoints/
+*.pt
+*.safetensors
+
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
